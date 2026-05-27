@@ -1,164 +1,186 @@
 {
   "personal_info": {
-    "name": "Lee Roy Pinto",
-    "email": "leroy.pinto84@gmail.com",
-    "phone": "0447084032",
-    "location": "Gordon, Sydney, NSW, Australia",
-    "linkedin_url": "https://linkedin.com/in/pintoleroy",
-    "github_url": "",
-    "date_of_birth": "31/12/1984",
-    "citizenship": "Australian",
-    "marital_status": "Married"
+    "name": "Hunter He",
+    "email": "he_hunter@hotmail.com",
+    "phone": "+61 466 210 219",
+    "location": "Sydney, Australia",
+    "citizenship": "Australian Citizenship",
+    "linkedin_url": "linkedin.com/in/hunterhe",
+    "github_url": null
   },
   "skills": {
     "technical": [
-      "AI/ML", "Multi-agent AI", "Claude", "OpenAI", "LangGraph", "RAG", "GenUI", "LLM",
-      "AWS", "GCP", "Lambda", "Serverless", "Python", "JavaScript", "Java", "C#", ".NET",
-      "React", "Django", "Spring", "Docker", "Kubernetes", "SQL", "MongoDB", "PostgreSQL",
-      "Git", "CI/CD", "Agile", "Scrum", "TensorFlow", "PyTorch", "Data Platforms",
-      "Analytics", "AdTech", "MarTech", "DoubleClick", "Google Analytics", "Cloud Computing",
-      "Enterprise Architecture", "Microservices", "API Development", "Web Scraping"
+      "SEO (Technical, Content-led, Organic Acquisition)",
+      "GEO (Generative Engine Optimization)",
+      "AIO (AI Optimization)",
+      "CRO (Conversion Rate Optimization)",
+      "A/B and Multivariate Testing",
+      "Personalization (Adobe Target, Adobe Audience Manager)",
+      "Ecommerce P&L Ownership",
+      "DTC Subscription Models",
+      "Checkout Optimization",
+      "Conversion Funnel Analysis",
+      "Landing Page Optimization",
+      "Email Marketing Strategy",
+      "CRM Segmentation",
+      "Retention/Onboarding Flows",
+      "Customer Lifetime Value Analysis",
+      "Churn Management",
+      "Adobe Analytics",
+      "Google Analytics",
+      "Contentsquare",
+      "Ahrefs",
+      "SEMRush",
+      "Moz",
+      "Google Search Ads 360",
+      "Claude / AI Automation",
+      "Cross-sell/Upsell Strategy",
+      "Promotional Campaign Execution"
     ],
     "soft": [
-      "Leadership", "Strategic Partnerships", "Entrepreneurship", "Digital Strategy",
-      "Fundraising", "Team Building", "Business Development", "Product Management",
-      "P&L Management", "Board Management", "Investor Relations", "Public Speaking",
-      "Negotiation", "Cross-functional Collaboration", "Change Management"
+      "Cross-functional Team Leadership (8+ direct reports)",
+      "Stakeholder Management",
+      "Executive Reporting",
+      "OKR Setting",
+      "Test-and-Learn Culture",
+      "AI Adoption Leadership",
+      "Business Development",
+      "Client Relationship Management",
+      "Mentoring"
     ],
-    "languages": ["English"],
+    "languages": [
+      "English"
+    ],
     "certifications": [
-      "AWS Certified Cloud Practitioner",
-      "Google Analytics Individual Qualification",
-      "Google Digital Sales Certification",
-      "Ektron Certified Developer",
-      "High Performance Collaboration, Leadership, Teamwork, and Negotiation"
+      "Google Analytics Certified",
+      "Google Search Ads 360 Certified",
+      "Contentsquare Certified",
+      "Yoast, SEMRush & Ahrefs Certified",
+      "Coursera - Generative Engine Optimization (GEO) Specialization",
+      "Claude Certified Architect",
+      "AWS Certified AI Practitioner (In Progress)"
     ]
   },
   "experience": [
     {
-      "title": "Co-Founder / Director",
-      "company": "Ringkas",
-      "location": "Singapore",
-      "start_date": "01/2022",
+      "title": "Head of Customer Growth & Services",
+      "company": "Sprnt.ai",
+      "location": "Sydney, Australia",
+      "start_date": "01/2025",
       "end_date": "Present",
-      "description": "Built enterprise-grade AI mortgage infrastructure for banks & borrowers. Raised $11.5M USD, partnered with 32 financial institutions across Asia.",
+      "description": "Created customer acquisition and revenue growth strategy for an AI-powered SaaS platform, bridging commercial objectives with technical delivery across enterprise and DTC segments.",
       "achievements": [
-        "Raised $11.5M USD from institutional investors in US, Korea, Singapore",
-        "Built multi-agent AI architecture on AWS/GCP using Claude, OpenAI, LangGraph",
-        "Achieved $3M USD ARR and $700M USD annualized mortgage origination",
-        "Scaled team to 110 personnel across multiple departments",
-        "Built offshore R&D center of excellence in Vietnam",
-        "Closed enterprise clients including MUFG, OCBC, UOB"
+        "Defined and executed go-to-market strategy including revenue targets, promotional campaigns and acquisition collateral that accelerated pipeline growth",
+        "Led commercial discovery engagements with senior stakeholders, translating complex product capabilities into clear value propositions that secured proof-of-concept investments",
+        "Built trusted relationships with C-suite and board-level decision-makers through workshops, executive briefings and investment presentations",
+        "Provided customer and market intelligence to product teams, directly influencing roadmap priorities and product-market fit"
       ]
     },
     {
-      "title": "Head of Digital Natives",
-      "company": "Amazon Web Services",
-      "location": "Indonesia & Singapore",
-      "start_date": "11/2020",
-      "end_date": "05/2022",
-      "description": "Led business development, technology teams, and partnerships for South East Asia's Soonicorns and Unicorns.",
+      "title": "Head of Digital Optimisation and Search",
+      "company": "Foxtel Group (Foxtel, Kayo, Binge, Hubbl, Fox Sports Australia & Main Event)",
+      "location": "Sydney, Australia",
+      "start_date": "01/2022",
+      "end_date": "12/2025",
+      "description": "Accountable for organic demand & ecommerce conversion for subscription revenue / digital trading performance across Foxtel, Kayo Sports, BINGE, leading a cross-functional team spanning Optimisation/Personalisation, Search, Audience and Insights.",
       "achievements": [
-        "Managed $500M USD revenue business",
-        "Advised customers on digital and cloud strategy",
-        "Built strategic partnerships with Tokopedia, Shopee, Gojek, etc.",
-        "Managed high-performing teams across multiple strategic opportunities"
+        "Scaled the enterprise CRO program to a portfolio valued at ~$24.8M, executed 67 A/B tests with a 45% win rate and 25% average conversion uplift, generating $3.3M in annualised incremental revenue",
+        "Safeguarded $21.5M in potential revenue loss by identifying and halting underperforming digital experiences before full deployment",
+        "Architected the flagship SML personalisation project achieving 7% incremental conversion uplift, 50% increase in ARPU ($26 to $39), and materially improved retention",
+        "Engineered an automated watch-page system creating 5,300+ evergreen SEO pages, driving 321% increase in ranking keywords, 356K incremental unique visitors, and 8,927 new subscription sales",
+        "Increased 30% efficiency by rolling out Claude/Opus to automate SEO content gap analysis, content generation and QA",
+        "Expanded keyword visibility by 236% (44K to 104K top-10 keywords) over 12 months across a five-brand portfolio",
+        "Surpassed FoxSports digital ad revenue targets by 42% ($4.7M vs $3.3M target) and drove overall ad revenue to 123% of target ($12.7M vs $10.7M)",
+        "Identified and resolved a video revenue dip via partner switch from Unruly to TEADS, increasing CPM from $1.32 to $32.96 (2,397% uplift)",
+        "Exceeded Foxtel Premium Sales targets resulting in ~$4M annual revenue (14.7K vs 10.5K target)",
+        "Led Contentsquare rollout as enterprise digital experience analytics platform across four brands, accrediting 37 users"
       ]
     },
     {
-      "title": "President Director & CEO",
-      "company": "CT Corp Digital",
-      "location": "Singapore & Indonesia",
-      "start_date": "01/2018",
-      "end_date": "10/2020",
-      "description": "Launched corporate digital venture, built new businesses from ideation to launch.",
+      "title": "Head of Search and Audience",
+      "company": "Foxtel Group (Foxtel Premium, Broadband, Fox Sports)",
+      "location": "Sydney, Australia",
+      "start_date": "01/2019",
+      "end_date": "12/2022",
+      "description": "Accountable for growing the digital audience and maximising ecommerce revenue for Fox Sports and Foxtel, with a focus on organic acquisition, audience monetisation, cross-sell strategies and lifecycle marketing.",
       "achievements": [
-        "Built team of 200 people across digital initiatives",
-        "Created digital bank, payment, wealth management businesses",
-        "Led 3 M&As (beautynesia, femaledaily, pergi.com)",
-        "Built omnichannel eCommerce for Transmart Carrefour",
-        "Reported directly to Chairman of CT Corp"
+        "Realised ~$4M of annual revenue by delivering SEO recommendations across 573 pages, driving Foxtel Now sales (+13% YoY), Premium sales (+4% YoY), and package upgrades (+43% YoY)",
+        "Grew Fox Sports active email database by 29% (82K to 106K subscribers) and generated $196K+ in direct digital revenue through eDM campaigns",
+        "Contributed to $414K in wagering-related revenue and supported 130 commercial partnerships worth $2.4M in ad revenue"
       ]
     },
     {
-      "title": "General Manager & Head of Google Marketing Platforms for APAC",
-      "company": "Google",
-      "location": "Singapore",
-      "start_date": "08/2017",
-      "end_date": "02/2018",
-      "description": "Led Google Marketing Platforms business across APAC, enabling $4B USD revenue.",
+      "title": "Director",
+      "company": "Bitmap Pty Ltd",
+      "location": "Sydney, Australia",
+      "start_date": "08/2015",
+      "end_date": "06/2019",
+      "description": "Digital marketing agency servicing DTC and ecommerce clients across multiple industries, delivering end-to-end SEO, PPC, CRM, content and ecommerce growth strategy.",
       "achievements": [
-        "Managed DoubleClick and Google Analytics 360 Suite",
-        "Built APAC strategic priorities and 3-year vision",
-        "Lead end-to-end consultative strategic selling",
-        "Grew business with xxx% growth rates"
+        "Scaled to $1.8M ARR from scratch over 4 years",
+        "Managed full agency P&L, client relationships and strategic vendor partnerships across diverse verticals",
+        "Closed 28 enterprise brands including Department of Industry, Optus, Sheridan, Fairfax Media, MoneyMe, OFX, ROKT, NRMA",
+        "Built and led a team of 10-13 onshore marketing professionals with performance frameworks aligned to revenue KPIs"
       ]
     },
     {
-      "title": "Head of Data Platforms - APAC",
-      "company": "Google",
-      "location": "Singapore",
-      "start_date": "03/2016",
-      "end_date": "08/2017",
-      "description": "Led sales teams to digitize top 1000 advertisers through Asia Pacific.",
-      "achievements": [
-        "Launched Google Analytics 360 Suite for APAC",
-        "Built go-to-market plans across SEA & India",
-        "Keynote speaker at 35 industry events in 2016"
-      ]
+      "title": "Senior Portfolio Manager - Home Loans",
+      "company": "Westpac",
+      "location": "Sydney, Australia",
+      "start_date": "01/2015",
+      "end_date": "12/2016",
+      "description": "Senior Portfolio Manager in home loans division at one of Australia's big four banks.",
+      "achievements": []
+    },
+    {
+      "title": "Online Performance Director",
+      "company": "Communication Evolution",
+      "location": "Sydney, Australia",
+      "start_date": "01/2013",
+      "end_date": "12/2015",
+      "description": "Online performance leadership role at digital agency.",
+      "achievements": []
+    },
+    {
+      "title": "SEO Manager",
+      "company": "Amnesia Razorfish",
+      "location": "Sydney, Australia",
+      "start_date": "01/2012",
+      "end_date": "12/2013",
+      "description": "SEO management role at global digital agency.",
+      "achievements": []
+    },
+    {
+      "title": "Digital Marketing Specialist",
+      "company": "E-Web Marketing",
+      "location": "Sydney, Australia",
+      "start_date": "01/2008",
+      "end_date": "12/2011",
+      "description": "Digital marketing specialist role, early career foundation in SEO and digital marketing.",
+      "achievements": []
     }
   ],
   "education": [
     {
-      "degree": "Executive MBA",
-      "field": "Technology & Intrapreneurship",
-      "institution": "Australian Graduate School of Management, UNSW",
-      "graduation_year": "2020",
-      "gpa": ""
-    },
-    {
-      "degree": "MBA",
-      "field": "Global Business (Google MBA Program)",
-      "institution": "Duke University & Google",
-      "graduation_year": "2017",
-      "gpa": ""
-    },
-    {
-      "degree": "Bachelor of Engineering",
-      "field": "Computer Systems Engineering",
-      "institution": "University of Technology Sydney",
-      "graduation_year": "2007",
-      "gpa": ""
+      "degree": "Bachelor",
+      "field": "Information Communication Technology",
+      "institution": "University of Technology, Sydney",
+      "graduation_year": "2011",
+      "gpa": null
     }
   ],
-  "projects": [
-    {
-      "name": "Multi-Agent AI Platform at Ringkas",
-      "description": "Built multi-agentic AI skill layer on Claude leveraging agent skills & Claude code CLI, OpenAI & LangGraph for multi-agent orchestration",
-      "technologies": ["Claude", "OpenAI", "LangGraph", "RAG", "GenUI", "AWS", "GCP"],
-      "url": ""
-    }
-  ],
-  "summary": "Seasoned digital leader with 20+ years experience building and scaling businesses across North America and APAC. Co-Founder/Director at Ringkas building AI fintech infrastructure. Former Head of Digital Natives at AWS and senior leadership at Google. Expertise in AI/ML, cloud computing, digital strategy, and building high-performing teams. Raised $11.5M USD in funding and achieved $3M ARR with mortgage origination of $700M USD annualized.",
+  "projects": [],
+  "summary": "Commercially driven digital optimisation leader with 17+ years of progressive experience scaling SEO, CRO, and digital audience strategies across major Australian media and entertainment brands. Proven track record building high-performing teams that consistently outperform benchmarks, including delivering a CRO program with a 45% win rate generating $3.3M in annualised incremental revenue. Expert at translating complex data into revenue-generating digital experiences across multi-brand subscription and advertising portfolios.",
   "preferences": {
-    "desired_roles": [
-      "Chief Technology Officer",
-      "VP of Engineering", 
-      "Head of AI/ML",
-      "Technical Co-Founder",
-      "VP of Product & Engineering",
-      "Chief Product Officer",
-      "Head of Digital Innovation",
-      "GM/Director of Engineering"
-    ],
-    "locations": ["Sydney", "Singapore", "San Francisco", "Remote", "Hybrid"],
-    "remote_preference": "hybrid",
-    "salary_min": 350000,
-    "salary_max": 600000,
-    "company_size": ["startup", "scaleup", "enterprise"],
-    "industries": ["AI/ML", "Fintech", "Cloud Computing", "Enterprise Software", "Digital Transformation"],
+    "desired_roles": [],
+    "locations": ["Sydney"],
+    "remote_preference": "",
+    "salary_min": null,
+    "salary_max": null,
+    "company_size": [],
+    "industries": ["Media", "Entertainment", "SaaS", "Digital Marketing", "Ecommerce"],
     "job_type": "full-time",
-    "willing_to_relocate": true,
+    "willing_to_relocate": false,
     "visa_sponsorship_needed": false
   }
 }
